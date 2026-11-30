@@ -131,5 +131,5 @@ export const CERTIFICATIONS = [
 export const ACHIEVEMENTS = [
   { label: "GeeksforGeeks", caption: "Algorithmic problems solved in Java and Python", detail: "Institute Rank 26", value: 120, suffix: "+", logo: null as string | null },
   { label: "NPTEL", caption: "Online Courses · Elite Certifications", detail: "Microprocessor & Interfacing (62.0%) · Human Computer Interaction (80.0%)", value: 2, suffix: "", logo: null as string | null },
-  { label: "Volleyball", caption: "District Champion, Siddhartha Inter-Collegiate Sports Meet", detail: "Sports honours", value: null as number | null, suffix: "", logo: null as string | null },
+  { label: "Projects", caption: "Full-Stack & Backend Applications", detail: "Hospital Management System · Job Portal RESTful Backend", value: 2, suffix: "", logo: null as string | null },
 ];

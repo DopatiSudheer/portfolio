@@ -129,7 +129,7 @@ export const CERTIFICATIONS = [
   { title: "Human Computer Interaction", issuer: "NPTEL", grade: "Elite + Silver", score: "80.0%", duration: "Jan-2026" },
 ];
 export const ACHIEVEMENTS = [
+  { label: "Projects", caption: "Full-Stack & Backend Applications", detail: "Hospital Management System · Job Portal RESTful Backend · QMart E-Commerce", value: 3, suffix: "", logo: null as string | null },
   { label: "GeeksforGeeks", caption: "Algorithmic problems solved in Java and Python", detail: "Institute Rank 26", value: 120, suffix: "+", logo: null as string | null },
   { label: "NPTEL", caption: "Online Courses · Elite Certifications", detail: "Microprocessor & Interfacing (62.0%) · Human Computer Interaction (80.0%)", value: 2, suffix: "", logo: null as string | null },
-  { label: "Projects", caption: "Full-Stack & Backend Applications", detail: "Hospital Management System · Job Portal RESTful Backend", value: 2, suffix: "", logo: null as string | null },
 ];
